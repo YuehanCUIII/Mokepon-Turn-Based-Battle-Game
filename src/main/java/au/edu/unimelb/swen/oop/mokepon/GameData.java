@@ -12,6 +12,8 @@ public final class GameData {
     private final MapData mapData;
     private final PathCollection pathCollection;
 
+
+
     private GameData(List<Mokepon> mokepons,
         MapData mapData, PathCollection pathCollection) {
 
