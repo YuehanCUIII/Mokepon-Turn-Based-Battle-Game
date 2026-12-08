@@ -92,8 +92,6 @@ Project2/
 
 ---
 
-# English Edition
-
 # Mokepon — A Turn-Based Battle Game
 
 A desktop game developed with Java and JavaFX, featuring character
